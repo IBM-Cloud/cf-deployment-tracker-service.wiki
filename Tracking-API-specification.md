@@ -12,14 +12,14 @@ To record an application deployment:
   ```
   {
     application_name: string, 
-    application_uris:
+    application_uris: string,
     application_version: string, 
-    bound_vcap_services:
+    bound_vcap_services: string,
     code_version: string,        
     date_sent: dateTime,         
     repository_url: string,
     runtime: string,
-    space_id: string,
+    space_id: string
   }
   ```
 
@@ -27,9 +27,9 @@ To record an application deployment:
     * application_uris: Cloud Foundry Environment variable [VCAP_APPLICATION attribute `application_uris`](http://docs.cloudfoundry.org/devguide/deploy-apps/environment-variable.html#VCAP-APPLICATION)
     * application_version: Cloud Foundry Environment variable [VCAP_APPLICATION attribute `application_version`](http://docs.cloudfoundry.org/devguide/deploy-apps/environment-variable.html#VCAP-APPLICATION)
     * bound_vcap_services:
-    * code_version:
+    * code_version: Sample application code version
     * date_sent: [ISO 8601 formatted date/time](http://xml2rfc.ietf.org/public/rfc/html/rfc3339.html#anchor14) `1985-04-12T23:20:50.52Z` (preferred)
-    * repository_url
+    * repository_url: [GitHub] repository URL of the sample application (e.g. `https://github.com/ibm-cds-labs/simple-data-pipe.git`)
     * runtime: one of `nodejs`, `java`, `python`,`go`, `swift`
     * space_id: Cloud Foundry Environment variable [VCAP_APPLICATION attribute `space_id`](http://docs.cloudfoundry.org/devguide/deploy-apps/environment-variable.html)
 
