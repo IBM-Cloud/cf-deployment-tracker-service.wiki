@@ -23,3 +23,5 @@ To validate that your tracking configuration was correct:
  - Click on the magnifying glass next to the repository URL
  - Embed your deployment badge or _Deploy to Bluemix_ button in your readme, blog post or other asset.
 
+![embed](../images/embed.png)
+
