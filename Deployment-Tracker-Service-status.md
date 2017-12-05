@@ -3,7 +3,10 @@
 **November 20, 2017**: The Deployment Tracker Service is deprecated. If you are currently utilizing this service to track deployments of your sample application to the IBM Cloud you will need to migrate by the end of the year. Contact us in the `advo-metrics` Slack channel in [IBM Watson Cloud Platform](https://ibm-cloudplatform.slack.com) or [IBM Watson Data Platform](https://watsondataplatform.slack.com/). Thank you.
 * The server now responds to tracking requests with [HTTP status code `410`](https://tools.ietf.org/html/rfc7231#section-6.5.9).
 
-**December 5, 2017**: The Deployment Tracker Service no longer captures tracking requests. Applications that are using one of the Deployment Tracker Client libraries are advised to migrate to the [Metrics Collector Service](https://github.com/IBM/metrics-collector-service).
+**December 5, 2017**: 
+ * The Deployment Tracker Service no longer captures tracking requests. 
+ * Applications that are using one of the Deployment Tracker Client libraries are advised to migrate to the [Metrics Collector Service](https://github.com/IBM/metrics-collector-service).
+ * The latest (and final) version of the [Deployment Tracker client for Node.js](https://github.com/IBM-Bluemix/cf-deployment-tracker-client-node) no longer submits tracking requests. 
 
 ***
 
