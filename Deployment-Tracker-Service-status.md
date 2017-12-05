@@ -5,7 +5,7 @@
 
 **December 5, 2017**: 
  * The Deployment Tracker Service no longer captures tracking requests. 
- * Applications that are using one of the Deployment Tracker Client libraries are advised to migrate to the [Metrics Collector Service](https://github.com/IBM/metrics-collector-service).
+ * **Applications that are using one of the Deployment Tracker Client libraries are advised to migrate to the [Metrics Collector Service](https://github.com/IBM/metrics-collector-service).**
  * The latest (and final) version of the [Deployment Tracker client for Node.js](https://github.com/IBM-Bluemix/cf-deployment-tracker-client-node) no longer submits tracking requests. 
 
 ***
