@@ -8,4 +8,4 @@
 ***
 
 Upcoming changes:
- * January 2018: The Deployment Tracker Service
+ * January 2018: The Deployment Tracker Service will switched over to idle mode. All API requests are denied and statistics pages are disabled.
