@@ -9,6 +9,9 @@
  * The latest (and final) version of the [Deployment Tracker client for Node.js](https://github.com/IBM-Bluemix/cf-deployment-tracker-client-node) on [NPMJS](https://www.npmjs.com/package/cf-deployment-tracker-client) no longer submits tracking requests. The new metrics client for Node.js can be found [here](https://github.com/IBM/metrics-collector-client-node).
  * The latest (and final) version of the [Deployment Tracker client for Python](https://github.com/IBM-Bluemix/cf-deployment-tracker-client-python) on [PyPi](https://pypi.python.org/pypi/cf-deployment-tracker) no longer submits tracking requests. The new metrics client for Python can be found [here](https://github.com/IBM/metrics-collector-client-python).
 
+**December 6, 2017**: 
+ * The latest (and final) version of the [Deployment Tracker client for Java](https://github.com/IBM-Bluemix/cf-deployment-tracker-client-java) on the [Central Repository](https://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.ibm.bluemix.deploymenttracker%22) no longer submits tracking requests. The new metrics client for Java can be found [here](https://github.com/IBM/metrics-collector-client-java).
+
 ***
 
 Upcoming changes:
